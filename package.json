@@ -1,0 +1,20 @@
+{
+  "name": "com.rajunior.third-person-pack",
+  "version": "1.0.0",
+  "displayName": "Third Person Pack",
+  "description": "Third-person player movement + orbit camera rig for Unity 6 projects.",
+  "unity": "6000.0",
+  "keywords": [
+    "third-person",
+    "camera",
+    "player",
+    "controller",
+    "prototype"
+  ],
+  "author": {
+    "name": "rajunior"
+  },
+  "dependencies": {
+    "com.unity.inputsystem": "1.17.0"
+  }
+}
